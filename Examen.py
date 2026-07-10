@@ -9,4 +9,36 @@ def mostrar_menu():
 6. Salir
 =====================================   
     """)
+def leer_op():
+    while True:
+        try:
+            op = int(input("Ingrese una opción: "))
+            if 1 <= op <= 6:
+                return op
+            else:
+                print("Opción inválida. Por favor, seleccione una opción válida.")
+        except ValueError:
+            print("Entrada inválida. Por favor, ingrese un número entero.")
+def stock_por_especie():
+    # Lógica para mostrar el stock por especie
+    pass
 mostrar_menu()
+def main():
+    while True:
+        mostrar_menu()
+        opcion = input("Seleccione una opción: ")
+        if opcion == "1":
+            stock_por_especie()
+        elif opcion == "2":
+            busqueda_por_rango_precio()
+        elif opcion == "3":
+            actualizar_precio_producto()
+        elif opcion == "4":
+            agregar_producto()
+        elif opcion == "5":
+            eliminar_producto()
+        elif opcion == "6":
+            print("Saliendo del programa...")
+            break
+        else:
+            print("Opción inválida. Por favor, seleccione una opción válid
