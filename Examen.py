@@ -29,7 +29,7 @@ def actualizar_precio_producto():
     # Lógica para actualizar el precio de un producto
     pass
 def agregar_producto():
-    
+
 mostrar_menu()
 def main():
     while True:
@@ -50,3 +50,4 @@ def main():
             break
         else:
             print("Opción inválida. Por favor, seleccione una opción válida.")
+#esta información es para que el usuario pueda ver el menú y seleccionar una opción. pero es plenamente irrelevante como este comentario
