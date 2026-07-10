@@ -51,3 +51,4 @@ def main():
         else:
             print("Opción inválida. Por favor, seleccione una opción válida.")
 #esta información es para que el usuario pueda ver el menú y seleccionar una opción. pero es plenamente irrelevante como este comentario
+#esta información no es necesaria para el funcionamiento del programa, pero puede ser útil para entender la estructura del código y cómo se manejan las opciones del menú.
