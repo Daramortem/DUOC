@@ -22,6 +22,14 @@ def leer_op():
 def stock_por_especie():
     # Lógica para mostrar el stock por especie
     pass
+def busqueda_por_rango_precio():
+    # Lógica para buscar productos por rango de precio
+    pass
+def actualizar_precio_producto():
+    # Lógica para actualizar el precio de un producto
+    pass
+def agregar_producto():
+    
 mostrar_menu()
 def main():
     while True:
@@ -41,4 +49,4 @@ def main():
             print("Saliendo del programa...")
             break
         else:
-            print("Opción inválida. Por favor, seleccione una opción válid
+            print("Opción inválida. Por favor, seleccione una opción válida.")
